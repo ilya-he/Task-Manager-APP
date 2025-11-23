@@ -146,7 +146,7 @@ streamlit run frontend.py
 ---
 
 ✨ **KaryaMate — Your Smart Companion for Tasks**
-=======
+======
 ✅ Frontend integration with backend
 
 🔜 User authentication & task CRUD
